@@ -1,0 +1,1 @@
+{"version":3,"file":"StoreApiService.d.ts","sourceRoot":"","sources":["../../src/services/StoreApiService.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,OAAO,EAAE,iBAAiB,EAAE,MAAM,oBAAoB,CAAC;AAEhE,qBAAa,eAAe;IACxB,OAAO,CAAC,QAAQ,CAAC,OAAO,CAAS;gBAErB,OAAO,GAAE,MAAmC;IAI3C,cAAc,IAAI,OAAO,CAAC,OAAO,EAAE,CAAC;IAoBpC,cAAc,CAAC,EAAE,EAAE,iBAAiB,GAAG,OAAO,CAAC,OAAO,CAAC;CAoBvE"}
